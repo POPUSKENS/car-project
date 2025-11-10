@@ -25,5 +25,9 @@ public class Cache<T> {
         items.addLast(item);
     }
     
+    public boolean remove(T item) {
+        return items.remove(item);
+    }
+
     
 }
