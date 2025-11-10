@@ -37,6 +37,9 @@ public class Cache<T> {
         return items.isEmpty() ? null : items.getFirst();
     }
 
-    
+    public T getLast() {
+        return items.isEmpty() ? null : items.getLast();
+    }
 
+    
 }
