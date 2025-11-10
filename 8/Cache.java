@@ -48,5 +48,17 @@ public class Cache<T> {
         return items.get(i);
     }
 
-    
+     public int size() {
+        return items.size();
+    }
+
+
+    public int getMaxSize() {
+        return maxSize;
+    }
+
+    @Override
+    public String toString() {
+        return "Cache{size=" + items.size() + ", maxSize=" + maxSize + ", items=" + items + "}";
+    }
 }
