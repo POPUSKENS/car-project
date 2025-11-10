@@ -33,5 +33,10 @@ public class Cache<T> {
         return items.contains(item);
     }
 
+    public T getFirst() {
+        return items.isEmpty() ? null : items.getFirst();
+    }
+
     
+
 }
